@@ -2,6 +2,21 @@
 
 An OLED workbench for the **Heltec WiFi LoRa 32 V4** with native USB telemetry, Wi-Fi and Bluetooth tools. This source release targets an ESP32-S3 with 16 MB flash and 2 MB quad PSRAM. It is independent of the V3 Pocket Lab firmware.
 
+![GEKKO V4 in an open black enclosure with an external antenna and magnetic lid](docs/images/gekko-v4.jpg)
+
+[Explore the enclosure](docs/Hardware-gallery.md) · [Check board compatibility](HARDWARE.md) · [Build Core](#build-core)
+
+## What works in this source release
+
+| Capability | Core | Experimental V4.2 |
+| --- | --- | --- |
+| OLED menus, Wi-Fi and BLE tools, USB telemetry | Included | Included |
+| LoRa radio | Disabled | Receive only on matching hardware |
+| Meshtastic chat, private channels and relaying | Not included | Not included |
+| GPS position sharing, voice and phone messaging | Not included | Not included |
+
+The enclosure can accommodate additional hardware. A module in the case does not enable its features in firmware. The [design artwork](docs/Hardware-gallery.md#alternate-firmware-concepts) shows ideas for other configurations.
+
 ## Choose a build
 
 | PlatformIO environment | Purpose |
